@@ -1,0 +1,259 @@
+﻿@{
+    ViewData["Title"] = "My CV";
+}
+
+<header class="section-padding">
+    <div class="container py-5">
+        <div class="row align-items-center">
+            <div class="col-lg-7 text-lg-start text-center mb-5 mb-lg-0">
+                <h1 class="display-2 fw-bold mb-3">Ruan Hartman</h1>
+                <p class="lead text-info mb-4 fs-3">
+                    Final Year Full-Time Computer and Information Sciences Student
+                </p>
+                <p class="text-muted fs-5 mb-5" style="max-width: 500px;">
+                    Specializing in modern ASP.NET architectures, scalable cloud solutions, and clean, interface design.
+                </p>
+                <div class="d-flex justify-content-lg-start justify-content-center gap-3">
+                    <a href="#contact" class="btn btn-outline-accent px-4 py-2">Get In Touch</a>
+                    <a href="#projects" class="btn btn-link text-decoration-none text-white">View Projects →</a>
+                </div>
+            </div>
+
+            <div class="col-lg-5 text-center">
+                <div class="position-relative d-inline-block">
+                    <img src="~/Images/2.jpeg"
+                         class="img-fluid rounded-4 shadow-lg header-photo"
+                         style="width: 380px; height: 500px; object-fit: cover;"
+                         alt="Profile Portrait" />
+
+                    
+                    <div class="position-absolute top-0 start-0 translate-middle-n z-n1"
+                         style="width: 100px; height: 100px; background: var(--accent); opacity: 0.1; filter: blur(40px);">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+<div class="container">
+    <hr class="border-secondary">
+
+    <section id="about" class="section-padding">
+        <div class="container">
+            <div class="row align-items-center gy-5">
+                <div class="col-lg-6">
+                    <h2 class="display-5 fw-bold mb-4">About Me</h2>
+                    <div class="text-muted fs-5">
+                        <p>
+                            I am a dedicated Software Engineer with a focus on creating impact through code.
+                            Over the years, I've honed my skills in the .NET ecosystem, bridging the gap
+                            between complex backend logic and intuitive frontend experiences. I focus on keeping
+                            project neat while handling complex problem solving situations. 
+                        </p>
+                        <p>
+                            I started with an IT subject at school and i was hooked! I found interest in alot of IT technologies and
+                            my curiosity has driven me to study these technologies to see how they work. I enjoy finding solutions for 
+                            people and helping them create applications which can solve the problems. I love what I do and I strive to 
+                            learn and study more about programming.
+                           
+                        </p>
+                        <p>
+                            I have been a natural leader throughout my life as I was a leader in Primary- and Highschool. Along with this 
+                            i was captain of various sport teams where i contributed. In sports i also learned the fundementals of group work
+                            and how to succesfully complete a mission as a group.
+
+                        </p>
+                    </div>
+
+                    <div class="row mt-4">
+                        <div class="col-6">
+                            <h3 class="text-info mb-0">2+</h3>
+                            <small class="text-muted">Years Experience</small>
+                        </div>
+                        <div class="col-6">
+                            <h3 class="text-info mb-0">10+</h3>
+                            <small class="text-muted">Projects Completed</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="about-image-wrapper ps-lg-5">
+                        <img src="~/Images/3.jpeg"
+                             class="img-fluid rounded-4 shadow-lg border border-secondary"
+                             style="width: 100%; height: auto; max-height: 600px; object-fit: contain; background-color: #25282c;"
+                             alt="Me at work" />
+
+                        <div class="about-shape"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="section-padding">
+        <h2 class="mb-5 text-center">Work Experience</h2>
+        <div class="card mb-3 p-4">
+            <div class="d-flex justify-content-between">
+                <h4 class="text-info">VIP Shauffeur</h4>
+                <span class="text-muted">2023</span>
+            </div>
+            <h5>Cool Concerts</h5>
+            <p class="text-muted mt-2">Worked as a driver for VIP artists to take them to their desired points. These artists include
+                : Ricus Nel, Dozi, Bobby Van Jaarsveld, Karlien van Jaarsveld, Kurt Darren.
+            </p>
+        </div>
+        <div class="card p-4">
+            <div class="d-flex justify-content-between">
+                <h4 class="text-info">Admin</h4>
+                <span class="text-muted">2022 - Current</span>
+            </div>
+            <h5>Hartman Accounting</h5>
+            <p class="text-muted mt-2">Assist with various admin work. Gained experience with Microsoft Excel, Word, Powerpoint.</p>
+        </div>
+        <div class="card p-4">
+            <div class="d-flex justify-content-between">
+                <h4 class="text-info">Read-Only Websites</h4>
+                <span class="text-muted">2024 - Current</span>
+            </div>
+            <h5>Hartman Accounting</h5>
+            <p class="text-muted mt-2">Creating of small scale web solutions for clients who need a simple website with very little function
+                . This brought focus to my design and user interface techniques.
+            </p>
+        </div>
+    </section>
+
+    <section id="skills" class="section-padding text-center">
+        <h2 class="mb-5">Skills</h2>
+        <div class="d-flex flex-wrap justify-content-center gap-3">
+            <span class="badge badge-skill p-3 fs-6">C# / .NET Core</span>
+            <span class="badge badge-skill p-3 fs-6">ASP.NET MVC</span>
+            <span class="badge badge-skill p-3 fs-6">SQL Server</span>
+            <span class="badge badge-skill p-3 fs-6">JavaScript</span>
+            <span class="badge badge-skill p-3 fs-6">HTML</span>
+            <span class="badge badge-skill p-3 fs-6">CSS</span>
+            <span class="badge badge-skill p-3 fs-6">Java</span>
+            <span class="badge badge-skill p-3 fs-6">GitHub</span>
+            <span class="badge badge-skill p-3 fs-6">Entity Framework</span>
+            <span class="badge badge-skill p-3 fs-6">MongoDB</span>
+            
+        </div>
+    </section>
+
+    <section id="projects" class="section-padding">
+        <div class="container">
+            <h2 class="mb-5 display-5 fw-bold text-lg-start text-center">Featured Projects</h2>
+            <div class="row g-4">
+
+                <div class="col-md-6">
+                    <a href="https://github.com/hartmanRuan/st10453370_POE_PART3_CLDV6212.git" target="_blank" class="text-decoration-none">
+                        <div class="card h-100 p-4 project-card">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <h3 class="text-white h4 mb-0">E-Commerce Retail Application</h3>
+                                <i class="bi bi-github fs-3 text-info"></i>
+                            </div>
+                            <p class="text-muted">
+                                "An online retail platform, which makes use of functions and made with ASP.NET MVC. Add items to cart, place order, login page, 
+                                complete orders and oversee the entire stocklist"
+                            </p>
+                            <div class="mt-auto">
+                                <span class="badge badge-skill rounded-pill">ASP.NET MVC</span>
+                                <span class="badge badge-skill rounded-pill">EF Core</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-md-6">
+                    <a href="https://github.com/hartmanRuan/CLDV_PART_2_POE_ST10453370.git" target="_blank" class="text-decoration-none">
+                        <div class="card h-100 p-4 project-card">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <h3 class="text-white h4 mb-0">Event Manger Application</h3>
+                                <i class="bi bi-github fs-3 text-info"></i>
+                            </div>
+                            <p class="text-muted">
+                                An application made to plan for events. Select venue, see if venues are available, add venues and new events.
+                            </p>
+                            <div class="mt-auto">
+                                <span class="badge badge-skill rounded-pill">ASP.NET MVC</span>
+                                <span class="badge badge-skill rounded-pill">EF Core</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-md-6">
+                    <a href="https://github.com/hartmanRuan/prog6221-st10453370-poe-part1.git" target="_blank" class="text-decoration-none">
+                        <div class="card h-100 p-4 project-card">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <h3 class="text-white h4 mb-0">Cybersecurity Chatbot</h3>
+                                <i class="bi bi-github fs-3 text-info"></i>
+                            </div>
+                            <p class="text-muted">
+                                An application made to help and educate users via Chatbot format. Chatbot looks for key words and phrases to
+                                generate responses for the user to educate them about cybersecurity.
+                            </p>
+                            <div class="mt-auto">
+                                <span class="badge badge-skill rounded-pill">C#</span>
+                                
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="section-padding">
+        <h2 class="mb-5 text-center">Education</h2>
+        <div class="card mb-3 p-4">
+            <div class="d-flex justify-content-between">
+                <h4 class="text-info">Bachelor of Computer and Information Sciences</h4>
+                <span class="text-muted">2024 - Present</span>
+            </div>
+            <h5>Emeris University</h5>
+            <p class="text-muted mt-2">Here I completed various projects with a wide variety of frameworks, programming languages, 
+                and other services. I am currently in my final year and i am open to any Internship or Working opportunities.</p>
+        </div>
+        <div class="card p-4">
+            <div class="d-flex justify-content-between">
+                <h4 class="text-info">Bachelor of Mechanical Engineering</h4>
+                <span class="text-muted">2023 - 2024</span>
+            </div>
+            <h5>NWU Potchefstroom</h5>
+            <p class="text-muted mt-2">While studying at NWU, i worked on a hands on project where i created a thermometer. I had
+                to code the thermometer to take readings after certain time periods and write reports based off of the foundings. I 
+                completed this using C programming.
+            </p>
+        </div>
+    </section>
+
+    <section id="download" class="section-padding text-center bg-dark bg-opacity-25">
+        <div class="container">
+            <h2 class="display-5 fw-bold mb-4">Download CV PDF</h2>
+            <p class="text-muted mb-5 mx-auto" style="max-width: 600px;">
+                Need a hard copy of my experience? You can view or download my full resume by clicking the button below.
+            </p>
+
+            <a href="~/docs/Ruan Hartman CV.pdf"
+               target="_blank"
+               class="btn btn-outline-accent btn-lg px-5 py-3 rounded-pill fw-bold shadow">
+                <i class="bi bi-file-earmark-pdf"></i> View & Download Resume
+            </a>
+        </div>
+    </section>
+
+    <section id="contact" class="section-padding text-center">
+        <h2 class="mb-4">Get In Touch</h2>
+        <a href="https://za.linkedin.com/in/ruan-hartman-a90651250" target="_blank" class="fs-4 text-info fw-bold">
+            <i class="fs-4 text-info fw-bold"></i>
+            <span class="fs-4 text-info fw-bold">LinkedIn</span>
+        </a>
+        <p class="text-muted mb-4">See my LinkedIn page or contact me directly at:</p>
+        <a href="mailto:hartmanruanh@gmail.com" class="fs-4 text-info fw-bold">hartmanruanh@gmail.com</a>
+
+        <p class="text-muted mb-4">+27 63 680 7113</p>
+    </section>
+</div>
